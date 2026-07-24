@@ -1,4 +1,4 @@
-# Hack The Box - Sherlocks - Easy - Log4jammer
+# Hack The Box - Sherlocks - Easy - LogJammer
 
 
 ## When did the cyberjunkie user first successfully log into his computer? (UTC)
